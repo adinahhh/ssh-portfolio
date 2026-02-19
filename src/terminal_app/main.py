@@ -12,18 +12,19 @@ class PortfolioApp(App):
 
     def compose(self) -> ComposeResult:
         yield Header()
+
         with TabbedContent(initial="intro"):
             with TabPane("intro", id="intro"):
-                markdown_path = Path("intro.md")
+                markdown_path = Path("src/terminal_app/intro.md")
                 yield MarkdownViewer(markdown_path.read_text(), show_table_of_contents=False)
             with TabPane("experience", id="experience"):
-                markdown_path = Path("experience.md")
+                markdown_path = Path("src/terminal_app/experience.md")
                 yield MarkdownViewer(markdown_path.read_text())
             with TabPane("tech stacks", id="stacks"):
-                markdown_path = Path("tech_stacks.md")
+                markdown_path = Path("src/terminal_app/tech_stacks.md")
                 yield MarkdownViewer(markdown_path.read_text(), show_table_of_contents=False)
             with TabPane("projects", id="projects"):
-                markdown_path = Path("projects.md")
+                markdown_path = Path("src/terminal_app/projects.md")
                 yield Markdown(markdown_path.read_text())
 
         yield Footer()
@@ -39,5 +40,9 @@ class PortfolioApp(App):
         self.sub_title = "Portfolio App"
 
 
-if __name__ == '__main__':
+def main() -> None:
     PortfolioApp().run()
+
+
+if __name__ == '__main__':
+    main()

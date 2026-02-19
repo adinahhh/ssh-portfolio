@@ -1,0 +1,24 @@
+[project]
+name = "portfolio"
+version = "0.1.0"
+description = "Interactive terminal portfolio built with python and Textual"
+authors = [
+    {name = "adinahhh",email = "42357572+adinahhh@users.noreply.github.com"}
+]
+license = {text = "MIT"}
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "textual (>=8.0.0,<9.0.0)"
+]
+
+[tool.poetry]
+packages = [
+    {include = "terminal_app", from = "src"}
+]
+
+[project.scripts]
+portfolio = "terminal_app.main:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

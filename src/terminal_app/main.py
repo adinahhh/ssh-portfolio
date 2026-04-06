@@ -1,6 +1,6 @@
 from textual.app import App, ComposeResult
 from textual import events
-from textual.widgets import Header, Footer, MarkdownViewer, TabbedContent, TabPane
+from textual.widgets import Header, Footer, MarkdownViewer, Static, TabbedContent, TabPane
 from pathlib import Path
 
 
@@ -30,6 +30,11 @@ class PortfolioApp(App):
             with TabPane("projects", id="projects"):
                 markdown_path = base_dir/"projects.md"
                 yield MarkdownViewer(markdown_path.read_text())
+
+        yield Static(
+            "Use ← → to switch tabs, ↑ ↓ or mouse wheel to scroll",
+            id="help-bar",
+        )
 
         yield Footer()
 

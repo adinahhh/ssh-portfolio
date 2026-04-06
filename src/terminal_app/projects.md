@@ -1,16 +1,20 @@
-### terminal portfolio
+## terminal portfolio
 An interactive terminal-based portfolio built with Python and the Textual framework to create a more engaging, 
 developer-focused way for someone to learn about my experience and work.
 
 GitHub: [https://github.com/adinahhh/portfolio-tui](https://github.com/adinahhh/portfolio-tui)
 
-### ssh portfolio server
-A custom SSH server built in Go that uses challenge-response authentication to securely launch my terminal portfolio 
-for authenticated users.
+## ssh portfolio server
+A custom SSH server built in Go to power secure, terminal-based access to this portfolio.
+- Persistent key storage for returning users  
+- Rate limiting, connection limits, and session timeouts  
+- Persistent host key management to avoid trust warnings  
+- Audit logging for authentication and session activity  
+- Deployed on AWS EC2 behind an Elastic IP, managed with systemd
 
 GitHub: [https://github.com/adinahhh/portfolio-ssh](https://github.com/adinahhh/portfolio-ssh)
 
-### compiler-integrated SAST engine (in progress)
+## compiler-integrated SAST engine (in progress)
 I am currently designing a compiler-integrated SAST engine for Go to deepen my understanding of static analysis and 
 secure software development.
 

@@ -1,0 +1,15 @@
+Screen {
+    layout: vertical;
+}
+
+TabbedContent {
+    height: 1fr;
+}
+
+TabPane {
+    height: 1fr;
+}
+
+MarkdownViewer {
+    height: 1fr;
+}

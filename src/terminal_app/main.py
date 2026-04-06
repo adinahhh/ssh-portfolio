@@ -1,10 +1,12 @@
 from textual.app import App, ComposeResult
 from textual import events
-from textual.widgets import Header, Footer, Markdown, MarkdownViewer, TabbedContent, TabPane
+from textual.widgets import Header, Footer, MarkdownViewer, TabbedContent, TabPane
 from pathlib import Path
 
 
 class PortfolioApp(App):
+    CSS_PATH = "portfolio.tcss"
+
     BINDINGS = [
         ("d", "dark_mode", "dark mode"),
         ("q", "quit", "quit"),
@@ -27,7 +29,7 @@ class PortfolioApp(App):
                 yield MarkdownViewer(markdown_path.read_text(), show_table_of_contents=False)
             with TabPane("projects", id="projects"):
                 markdown_path = base_dir/"projects.md"
-                yield Markdown(markdown_path.read_text())
+                yield MarkdownViewer(markdown_path.read_text())
 
         yield Footer()
 

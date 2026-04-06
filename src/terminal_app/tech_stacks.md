@@ -5,11 +5,11 @@
 
 ## Frameworks:
 * I have used Micronaut with Kotlin
-* Django and Flask with python
+* Django and Flask with Python
 
 ## Tools:
 * Grafana
 * Docker
-* mongoDB
-* postgreSQL
+* MongoDB
+* PostgreSQL
 * Kafka
